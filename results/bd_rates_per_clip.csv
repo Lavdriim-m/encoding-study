@@ -1,0 +1,133 @@
+rq,clip,category,test,reference,metric,bd_rate_pct,bd_cubic_pct,overlap,used
+RQ1,crowd_run,fast_motion,x265,x264,vmaf,1.0,1.63,0.91,True
+RQ1,crowd_run,fast_motion,svtav1,x264,vmaf,-23.9,-15.53,0.76,True
+RQ1,crowd_run,fast_motion,svtav1,x265,vmaf,-22.9,-17.51,0.7,True
+RQ2,crowd_run,fast_motion,vt_h264,x264,vmaf,66.58,66.58,0.96,True
+RQ2,crowd_run,fast_motion,vt_hevc,x265,vmaf,63.38,56.99,0.79,True
+RQ2,crowd_run,fast_motion,vt_hevc,x264,vmaf,69.58,64.29,0.72,True
+RQ2,crowd_run,fast_motion,vt_h264_bf,x264,vmaf,72.52,73.89,0.95,True
+RQ2,crowd_run,fast_motion,vt_hevc_bf,x265,vmaf,49.75,48.1,0.92,True
+RQ2,crowd_run,fast_motion,vt_hevc_bf,x264,vmaf,52.72,52.31,0.83,True
+RQ2 B-frames,crowd_run,fast_motion,vt_h264_bf,vt_h264,vmaf,3.7,4.59,0.98,True
+RQ2 B-frames,crowd_run,fast_motion,vt_hevc_bf,vt_hevc,vmaf,-8.29,-5.19,0.86,True
+RQ1,night_fast,night,x265,x264,vmaf,-28.77,-27.76,0.85,True
+RQ1,night_fast,night,svtav1,x264,vmaf,-45.56,-33.12,0.75,True
+RQ1,night_fast,night,svtav1,x265,vmaf,-20.82,-12.84,0.65,True
+RQ2,night_fast,night,vt_h264,x264,vmaf,41.61,38.43,0.99,True
+RQ2,night_fast,night,vt_hevc,x265,vmaf,77.75,74.29,0.99,True
+RQ2,night_fast,night,vt_hevc,x264,vmaf,26.59,25.82,0.85,True
+RQ2,night_fast,night,vt_h264_bf,x264,vmaf,44.79,41.4,0.97,True
+RQ2,night_fast,night,vt_hevc_bf,x265,vmaf,65.07,62.94,0.94,True
+RQ2,night_fast,night,vt_hevc_bf,x264,vmaf,18.52,19.09,0.8,True
+RQ2 B-frames,night_fast,night,vt_h264_bf,vt_h264,vmaf,2.42,2.33,0.99,True
+RQ2 B-frames,night_fast,night,vt_hevc_bf,vt_hevc,vmaf,-7.42,-6.74,0.92,True
+RQ1,night_slow,night,x265,x264,vmaf,-61.97,-61.83,0.82,True
+RQ1,night_slow,night,svtav1,x264,vmaf,-81.34,-70.16,0.68,True
+RQ1,night_slow,night,svtav1,x265,vmaf,-50.97,-23.2,0.82,True
+RQ2,night_slow,night,vt_h264,x264,vmaf,180.94,169.72,0.55,True
+RQ2,night_slow,night,vt_hevc,x265,vmaf,491.46,489.68,0.76,True
+RQ2,night_slow,night,vt_hevc,x264,vmaf,118.57,120.93,0.64,True
+RQ2,night_slow,night,vt_h264_bf,x264,vmaf,196.88,184.42,0.54,True
+RQ2,night_slow,night,vt_hevc_bf,x265,vmaf,485.64,545.61,0.75,True
+RQ2,night_slow,night,vt_hevc_bf,x264,vmaf,116.46,142.17,0.64,True
+RQ2 B-frames,night_slow,night,vt_h264_bf,vt_h264,vmaf,8.33,9.53,0.97,True
+RQ2 B-frames,night_slow,night,vt_hevc_bf,vt_hevc,vmaf,-0.99,9.42,0.99,True
+RQ1,park_joy,fast_motion,x265,x264,vmaf,4.43,5.93,0.85,True
+RQ1,park_joy,fast_motion,svtav1,x264,vmaf,-29.88,-15.0,0.91,True
+RQ1,park_joy,fast_motion,svtav1,x265,vmaf,-29.72,-20.05,0.78,True
+RQ2,park_joy,fast_motion,vt_h264,x264,vmaf,106.39,103.54,0.88,True
+RQ2,park_joy,fast_motion,vt_hevc,x265,vmaf,80.11,71.07,0.8,True
+RQ2,park_joy,fast_motion,vt_hevc,x264,vmaf,92.32,85.77,0.68,True
+RQ2,park_joy,fast_motion,vt_h264_bf,x264,vmaf,108.01,104.68,0.85,True
+RQ2,park_joy,fast_motion,vt_hevc_bf,x265,vmaf,48.57,44.27,0.88,True
+RQ2,park_joy,fast_motion,vt_hevc_bf,x264,vmaf,57.09,55.4,0.75,True
+RQ2 B-frames,park_joy,fast_motion,vt_h264_bf,vt_h264,vmaf,1.57,1.68,0.97,True
+RQ2 B-frames,park_joy,fast_motion,vt_hevc_bf,vt_hevc,vmaf,-17.26,-15.12,0.91,True
+RQ1,screen_1,screen,x265,x264,vmaf,16.15,32.25,0.58,True
+RQ1,screen_1,screen,svtav1,x264,vmaf,-83.71,40027.56,0.15,False
+RQ1,screen_1,screen,svtav1,x265,vmaf,-86.64,21994.58,0.27,False
+RQ2,screen_1,screen,vt_h264,x264,vmaf,3.57,-1.34,0.59,True
+RQ2,screen_1,screen,vt_hevc,x265,vmaf,-26.98,-31.26,0.37,True
+RQ2,screen_1,screen,vt_hevc,x264,vmaf,-10.86,-19.73,0.21,False
+RQ2,screen_1,screen,vt_h264_bf,x264,vmaf,50.24,60.7,0.67,True
+RQ2,screen_1,screen,vt_hevc_bf,x265,vmaf,-11.26,-17.51,0.5,True
+RQ2,screen_1,screen,vt_hevc_bf,x264,vmaf,6.79,0.08,0.29,False
+RQ2 B-frames,screen_1,screen,vt_h264_bf,vt_h264,vmaf,44.87,65.47,0.89,True
+RQ2 B-frames,screen_1,screen,vt_hevc_bf,vt_hevc,vmaf,20.56,14.72,0.76,True
+RQ1,screen_2,screen,x265,x264,vmaf,-3.79,-2.59,0.85,True
+RQ1,screen_2,screen,svtav1,x264,vmaf,-35.9,7.28,0.86,True
+RQ1,screen_2,screen,svtav1,x265,vmaf,-32.41,13.09,0.94,True
+RQ2,screen_2,screen,vt_h264,x264,vmaf,271.13,265.66,0.62,True
+RQ2,screen_2,screen,vt_hevc,x265,vmaf,182.72,178.55,0.78,True
+RQ2,screen_2,screen,vt_hevc,x264,vmaf,176.95,178.11,0.68,True
+RQ2,screen_2,screen,vt_h264_bf,x264,vmaf,244.23,234.29,0.65,True
+RQ2,screen_2,screen,vt_hevc_bf,x265,vmaf,156.61,152.98,0.79,True
+RQ2,screen_2,screen,vt_hevc_bf,x264,vmaf,151.68,152.99,0.68,True
+RQ2 B-frames,screen_2,screen,vt_h264_bf,vt_h264,vmaf,-0.99,-2.1,0.84,True
+RQ2 B-frames,screen_2,screen,vt_hevc_bf,vt_hevc,vmaf,-9.11,-9.08,0.97,True
+RQ1,crowd_run,fast_motion,x265,x264,psnr_y,-9.31,-8.97,0.83,True
+RQ1,crowd_run,fast_motion,svtav1,x264,psnr_y,-22.14,-21.2,0.7,True
+RQ1,crowd_run,fast_motion,svtav1,x265,psnr_y,-9.12,-8.54,0.69,True
+RQ2,crowd_run,fast_motion,vt_h264,x264,psnr_y,54.36,54.71,0.95,True
+RQ2,crowd_run,fast_motion,vt_hevc,x265,psnr_y,57.19,56.22,0.83,True
+RQ2,crowd_run,fast_motion,vt_hevc,x264,psnr_y,46.89,46.69,0.69,True
+RQ2,crowd_run,fast_motion,vt_h264_bf,x264,psnr_y,54.77,54.63,0.94,True
+RQ2,crowd_run,fast_motion,vt_hevc_bf,x265,psnr_y,36.26,35.64,0.85,True
+RQ2,crowd_run,fast_motion,vt_hevc_bf,x264,psnr_y,25.53,25.63,0.7,True
+RQ2 B-frames,crowd_run,fast_motion,vt_h264_bf,vt_h264,psnr_y,0.2,-0.11,0.99,True
+RQ2 B-frames,crowd_run,fast_motion,vt_hevc_bf,vt_hevc,psnr_y,-12.54,-12.45,0.96,True
+RQ1,night_fast,night,x265,x264,psnr_y,-34.38,-34.19,0.79,True
+RQ1,night_fast,night,svtav1,x264,psnr_y,-44.79,-44.6,0.69,True
+RQ1,night_fast,night,svtav1,x265,psnr_y,-11.18,-11.24,0.66,True
+RQ2,night_fast,night,vt_h264,x264,psnr_y,30.19,29.93,0.91,True
+RQ2,night_fast,night,vt_hevc,x265,psnr_y,77.64,77.37,0.95,True
+RQ2,night_fast,night,vt_hevc,x264,psnr_y,17.24,17.49,0.81,True
+RQ2,night_fast,night,vt_h264_bf,x264,psnr_y,31.29,30.73,0.91,True
+RQ2,night_fast,night,vt_hevc_bf,x265,psnr_y,61.86,61.82,0.96,True
+RQ2,night_fast,night,vt_hevc_bf,x264,psnr_y,6.87,7.37,0.75,True
+RQ2 B-frames,night_fast,night,vt_h264_bf,vt_h264,psnr_y,0.87,0.65,0.99,True
+RQ2 B-frames,night_fast,night,vt_hevc_bf,vt_hevc,psnr_y,-8.73,-8.62,0.93,True
+RQ1,night_slow,night,x265,x264,psnr_y,-62.51,-62.67,0.84,True
+RQ1,night_slow,night,svtav1,x264,psnr_y,-81.41,-81.19,0.7,True
+RQ1,night_slow,night,svtav1,x265,psnr_y,-49.82,-49.13,0.83,True
+RQ2,night_slow,night,vt_h264,x264,psnr_y,155.12,154.42,0.67,True
+RQ2,night_slow,night,vt_hevc,x265,psnr_y,428.44,483.9,0.63,True
+RQ2,night_slow,night,vt_hevc,x264,psnr_y,91.93,110.79,0.6,True
+RQ2,night_slow,night,vt_h264_bf,x264,psnr_y,169.17,169.03,0.68,True
+RQ2,night_slow,night,vt_hevc_bf,x265,psnr_y,388.4,616.27,0.64,True
+RQ2,night_slow,night,vt_hevc_bf,x264,psnr_y,78.68,160.46,0.61,True
+RQ2 B-frames,night_slow,night,vt_h264_bf,vt_h264,psnr_y,6.93,7.14,0.97,True
+RQ2 B-frames,night_slow,night,vt_hevc_bf,vt_hevc,psnr_y,-5.85,26.26,0.9,True
+RQ1,park_joy,fast_motion,x265,x264,psnr_y,-6.47,-6.08,0.79,True
+RQ1,park_joy,fast_motion,svtav1,x264,psnr_y,-27.43,-26.45,0.72,True
+RQ1,park_joy,fast_motion,svtav1,x265,psnr_y,-15.87,-15.19,0.68,True
+RQ2,park_joy,fast_motion,vt_h264,x264,psnr_y,83.11,84.4,0.96,True
+RQ2,park_joy,fast_motion,vt_hevc,x265,psnr_y,79.32,78.22,0.84,True
+RQ2,park_joy,fast_motion,vt_hevc,x264,psnr_y,74.82,76.1,0.67,True
+RQ2,park_joy,fast_motion,vt_h264_bf,x264,psnr_y,80.04,80.5,0.97,True
+RQ2,park_joy,fast_motion,vt_hevc_bf,x265,psnr_y,43.55,43.7,0.84,True
+RQ2,park_joy,fast_motion,vt_hevc_bf,x264,psnr_y,37.49,38.78,0.66,True
+RQ2 B-frames,park_joy,fast_motion,vt_h264_bf,vt_h264,psnr_y,-1.46,-1.9,0.99,True
+RQ2 B-frames,park_joy,fast_motion,vt_hevc_bf,vt_hevc,psnr_y,-18.51,-17.82,0.98,True
+RQ1,screen_1,screen,x265,x264,psnr_y,10.39,10.48,0.69,True
+RQ1,screen_1,screen,svtav1,x264,psnr_y,-83.03,-83.43,0.41,True
+RQ1,screen_1,screen,svtav1,x265,psnr_y,-84.03,-84.31,0.59,True
+RQ2,screen_1,screen,vt_h264,x264,psnr_y,-1.0,-0.61,0.63,True
+RQ2,screen_1,screen,vt_hevc,x265,psnr_y,-27.09,-27.02,0.48,True
+RQ2,screen_1,screen,vt_hevc,x264,psnr_y,-17.77,-17.66,0.33,True
+RQ2,screen_1,screen,vt_h264_bf,x264,psnr_y,34.61,34.22,0.69,True
+RQ2,screen_1,screen,vt_hevc_bf,x265,psnr_y,-15.8,-15.35,0.5,True
+RQ2,screen_1,screen,vt_hevc_bf,x264,psnr_y,-3.74,-3.06,0.35,True
+RQ2 B-frames,screen_1,screen,vt_h264_bf,vt_h264,psnr_y,32.25,31.67,0.9,True
+RQ2 B-frames,screen_1,screen,vt_hevc_bf,vt_hevc,psnr_y,7.41,7.45,0.94,True
+RQ1,screen_2,screen,x265,x264,psnr_y,-2.01,-1.61,0.88,True
+RQ1,screen_2,screen,svtav1,x264,psnr_y,-29.8,-29.66,0.74,True
+RQ1,screen_2,screen,svtav1,x265,psnr_y,-25.88,-26.07,0.77,True
+RQ2,screen_2,screen,vt_h264,x264,psnr_y,264.81,275.77,0.51,True
+RQ2,screen_2,screen,vt_hevc,x265,psnr_y,153.1,141.85,0.72,True
+RQ2,screen_2,screen,vt_hevc,x264,psnr_y,150.51,140.39,0.72,True
+RQ2,screen_2,screen,vt_h264_bf,x264,psnr_y,218.63,219.48,0.64,True
+RQ2,screen_2,screen,vt_hevc_bf,x265,psnr_y,123.91,113.05,0.77,True
+RQ2,screen_2,screen,vt_hevc_bf,x264,psnr_y,122.15,112.2,0.77,True
+RQ2 B-frames,screen_2,screen,vt_h264_bf,vt_h264,psnr_y,-6.6,-8.29,0.75,True
+RQ2 B-frames,screen_2,screen,vt_hevc_bf,vt_hevc,psnr_y,-10.69,-10.9,0.91,True
